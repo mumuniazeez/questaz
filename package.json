@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+   "mobile": "pnpm --filter mobile start",
+   "backend": "pnpm --filter backend start:dev"
   },
   "keywords": [],
   "author": "",
