@@ -321,6 +321,9 @@ importers:
       react-native:
         specifier: 0.88.2
         version: 0.88.2(@babel/core@7.29.21(supports-color@11.0.0))(@react-native/metro-config@0.89.1(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@types/react@19.3.4)(react@19.3.0)(supports-color@11.0.0)
+      react-native-css-interop:
+        specifier: ^0.2.7
+        version: 0.2.7(efb9bdcaf9a6d7defb7f30ff63193691)
       react-native-gesture-handler:
         specifier: ~3.3.0
         version: 3.3.0(react-native@0.88.2(@babel/core@7.29.21(supports-color@11.0.0))(@react-native/metro-config@0.89.1(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@types/react@19.3.4)(react@19.3.0)(supports-color@11.0.0))(react@19.3.0)
