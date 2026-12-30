@@ -1,11 +1,25 @@
 import { Text, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";import {Image} from "expo-image"
+import { useEffect } from "react";
+import { router } from "expo-router";
 
-export default function Index() {
+export default function Index() {  
+  useEffect(() => {
+    setTimeout(() => {
+      router.replace("/onboarding");
+    }, 2000);
+  }, []);
+
   return (
-    <View className="flex-1 items-center justify-center bg-red-500">
-      <Text className="text-3xl">
-        Edit src/app/index.tsx to edit this screen.
-      </Text>
-    </View>
+    <SafeAreaView style={{ flex: 1 }}>
+      <View className="flex-1 justify-center items-center">
+        <Image
+          source={require("@/assets/images/splash-icon.png")}
+          style={{ width: 200, height: 200 }}
+          contentFit="contain"
+        />
+        <Text className="font-convergence text-5xl mt-[10px]">Questaz</Text>
+      </View>
+    </SafeAreaView>
   );
 }

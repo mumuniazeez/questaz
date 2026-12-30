@@ -23,28 +23,11 @@ export default function RootLayout() {
   }, [loaded, error]);
 
   if (!loaded && !error)
-    return (
-      <SafeAreaView style={{ flex: 1 }}>
-        <View
-          style={{ flex: 1, justifyContent: "center", alignItems: "center" }}
-        >
-          <Image
-            source={require("@/assets/images/splash-icon.png")}
-            style={{ width: 200, height: 200 }}
-            contentFit="contain"
-          />
-          <Text
-            style={{
-              fontFamily: "Convergence_400Regular",
-              fontSize: 54,
-              marginTop: 10,
-            }}
-          >
-            Questaz
-          </Text>
-        </View>
-      </SafeAreaView>
-    );
+    // if (true/)
+    return null;
 
-  return <Stack />;
+  return <Stack >
+    <Stack.Screen name="index" options={{headerShown: false}}/>
+    <Stack.Screen name="onboarding/index" options={{headerShown: false}}/>
+  </Stack>;
 }
